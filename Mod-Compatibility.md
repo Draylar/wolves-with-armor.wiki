@@ -10,7 +10,7 @@ To start, add a data file at `resources/static_data/wolveswitharmor/wolf_armor`.
 ```
 _Note: fireproof defaults to false, meaning you only need to specify it if the value is true._
 
-We can then add a recipe file at `resources/assets/modid/mayberecipes/obsidian_wolf_armor.json`:
+We can then add a recipe file at `resources/data/modid/mayberecipes/obsidian_wolf_armor.json`:
 ```json
 {
    "condition":{
